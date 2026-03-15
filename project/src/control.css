@@ -1,0 +1,94 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: transparent;
+  overflow: hidden;
+}
+
+.panel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(24, 24, 30, 0.95);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  -webkit-app-region: drag;
+}
+
+.label {
+  font-size: 13px;
+  color: #ccc;
+  white-space: nowrap;
+}
+
+input[type="range"] {
+  -webkit-app-region: no-drag;
+  width: 120px;
+  height: 6px;
+  accent-color: #5a9cf5;
+  cursor: pointer;
+}
+
+.value {
+  font-size: 13px;
+  color: #aaa;
+  min-width: 28px;
+  -webkit-app-region: no-drag;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #aaa;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-app-region: no-drag;
+}
+
+.checkbox-row input {
+  width: 16px;
+  height: 16px;
+  accent-color: #5a9cf5;
+  cursor: pointer;
+}
+
+.panel-buttons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  -webkit-app-region: no-drag;
+}
+
+.btn-minimize,
+.btn-close {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-minimize:hover,
+.btn-close:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.btn-close:hover {
+  background: rgba(220, 60, 60, 0.5);
+  color: #fff;
+}

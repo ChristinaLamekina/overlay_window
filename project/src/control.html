@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прозрачность</title>
+  <link rel="stylesheet" href="control.css">
+</head>
+<body>
+  <div class="panel" id="panel">
+    <span class="label">Прозрачность</span>
+    <input type="range" id="opacitySlider" min="1" max="100" value="90">
+    <span class="value" id="opacityValue">90</span>
+    <label class="checkbox-row">
+      <input type="checkbox" id="cbClickThrough" title="Включить — клики проходят сквозь окно карты">
+      <span>Запретить клики</span>
+    </label>
+    <div class="panel-buttons">
+      <button class="btn-minimize" id="btnMinimize" title="Свернуть">−</button>
+      <button class="btn-close" id="btnClose" title="Закрыть">×</button>
+    </div>
+  </div>
+  <script src="control.js"></script>
+</body>
+</html>
